@@ -1,0 +1,48 @@
+{
+  "name": "obscura",
+  "version": "0.1.0",
+  "description": "Operate and validate Obscura, the open-source headless browser for AI agents and web scraping: page loading, stealth browsing, screenshots, CDP automation, PDF export, MCP browser interaction and web extraction.",
+  "author": {
+    "name": "Obscura",
+    "url": "https://obscura.sh"
+  },
+  "homepage": "https://obscura.sh",
+  "repository": "https://github.com/h4ckf0r0day/obscura",
+  "license": "Apache-2.0",
+  "keywords": [
+    "obscura",
+    "headless-browser",
+    "web-scraping",
+    "stealth",
+    "cdp",
+    "puppeteer",
+    "playwright",
+    "mcp",
+    "screenshots",
+    "pdf"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Obscura",
+    "shortDescription": "Lightweight stealth headless browser in Rust",
+    "longDescription": "Use Obscura to load JavaScript pages, browse with stealth and anti-fingerprinting, block trackers, take and compare screenshots, automate via CDP with Puppeteer or Playwright, export PDFs, drive the browser over MCP, and extract web content, without launching Chromium.",
+    "developerName": "Obscura",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Take a screenshot of a page with Obscura",
+      "Scrape this site with Obscura in stealth mode",
+      "Connect Playwright to Obscura over CDP"
+    ],
+    "websiteURL": "https://obscura.sh",
+    "supportURL": "https://github.com/h4ckf0r0day/obscura/issues",
+    "brandColor": "#1A1A1A",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "screenshots": []
+  }
+}
